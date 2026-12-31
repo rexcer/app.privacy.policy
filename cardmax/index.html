@@ -1,433 +1,501 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CardMax — Privacy Policy</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>隱私權政策 / Privacy Policy - CardMax 刷卡回饋儀表板</title>
   <style>
     :root {
       --bg: #f8fafc;
       --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0f766e;
-      --accent-soft: #ccfbf1;
+      --text: #1e293b;
+      --muted: #64748b;
       --border: #e2e8f0;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0f172a;
-        --card: #1e293b;
-        --text: #f8fafc;
-        --muted: #cbd5e1;
-        --accent: #2dd4bf;
-        --accent-soft: #115e59;
-        --border: #334155;
-      }
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Noto Sans JP", "Noto Sans KR", Arial, sans-serif;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.75;
+      font-size: 15px;
     }
     .container {
-      max-width: 860px;
+      max-width: 780px;
       margin: 0 auto;
-      padding: 24px 16px 64px;
-    }
-    header {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-      margin-bottom: 20px;
+      border-radius: 12px;
+      padding: 36px 32px;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 16px;
+    @media (max-width: 600px) {
+      .container { padding: 24px 18px; }
     }
-    .brand-title {
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--accent);
-      margin: 0;
-    }
-    .pkg-badge {
-      font-size: 0.8rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      background: var(--accent-soft);
-      color: var(--text);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .lang-bar {
+    .lang-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-    }
-    .lang-btn {
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--muted);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .lang-btn:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-    .lang-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-    @media (prefers-color-scheme: dark) {
-      .lang-btn.active { color: #042f2e; }
-    }
-    article {
-      display: none;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 28px 24px;
-    }
-    article.active { display: block; }
-    h1 { font-size: 1.6rem; margin-top: 0; margin-bottom: 6px; }
-    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 20px; }
-    h2 {
-      font-size: 1.15rem;
-      margin-top: 28px;
-      margin-bottom: 8px;
-      padding-bottom: 4px;
+      gap: 10px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
-    p, li { color: var(--text); font-size: 0.97rem; }
-    ul { padding-left: 20px; }
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #ccfbf1;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: 24px;
+      margin: 0 0 8px;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13.5px;
+      margin: 0 0 24px;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 26px 0 10px;
+      padding-left: 10px;
+      border-left: 3px solid var(--accent);
+      line-height: 1.4;
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+    li { margin-bottom: 6px; }
     .highlight {
       background: var(--accent-soft);
-      border-left: 4px solid var(--accent);
-      padding: 12px 16px;
+      border: 1px solid #ccfbf1;
       border-radius: 8px;
+      padding: 14px 16px;
       margin: 16px 0;
-      font-size: 0.94rem;
+    }
+    .divider {
+      margin: 44px 0 36px;
+      border: 0;
+      border-top: 2px dashed var(--border);
     }
     a { color: var(--accent); }
     footer {
-      text-align: center;
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
       color: var(--muted);
-      font-size: 0.85rem;
-      margin-top: 28px;
+      font-size: 13px;
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <p class="brand-title">CardMax</p>
-        <span class="pkg-badge">com.akun.cardmax</span>
-      </div>
-      <div class="lang-bar" role="tablist" aria-label="Language selector">
-        <button class="lang-btn" data-lang="en" onclick="setLang('en')">English</button>
-        <button class="lang-btn" data-lang="zh-TW" onclick="setLang('zh-TW')">繁體中文</button>
-        <button class="lang-btn" data-lang="ja" onclick="setLang('ja')">日本語</button>
-        <button class="lang-btn" data-lang="ko" onclick="setLang('ko')">한국어</button>
-        <button class="lang-btn" data-lang="es" onclick="setLang('es')">Español</button>
-      </div>
-    </header>
+  <main class="container">
+    <nav class="lang-nav" aria-label="Language navigation">
+      <a href="#zh-hant">繁體中文</a>
+      <a href="#en">English</a>
+      <a href="#ja">日本語</a>
+      <a href="#ko">한국어</a>
+      <a href="#es">Español</a>
+    </nav>
 
-    <!-- ==================== ENGLISH ==================== -->
-    <article id="lang-en" lang="en">
-      <h1>Privacy Policy</h1>
-      <p class="meta">Effective Date: December 31, 2026 · App: <strong>CardMax</strong> (<code>com.akun.cardmax</code>)</p>
-
-      <div class="highlight">
-        <strong>Privacy First:</strong> CardMax does not require an account, does not ask for bank login credentials, and processes your banking notifications <strong>strictly on your device</strong>. We never upload your card transactions, notification text, or personal messages to our servers.
-      </div>
-
-      <h2>1. Information We Access &amp; How It Is Processed</h2>
-      <ul>
-        <li><strong>Notification Access (<code>NotificationListenerService</code>):</strong> With your explicit permission, CardMax reads notifications only from supported banking apps, digital wallets (e.g., Google Wallet, Samsung Pay), LINE official banking alerts, or apps you explicitly teach CardMax to recognize. It extracts only the transaction amount, merchant name, timestamp, and optional last 4 digits of a card to record unbilled spending locally.</li>
-        <li><strong>Filtering &amp; Sensitive Content:</strong> One-time passwords (OTPs), verification codes, ads, and non-transaction notifications are automatically ignored and never stored.</li>
-        <li><strong>No Server Upload:</strong> Notification content and transaction records remain stored locally in your device's private database (Room/SQLite). They are never transmitted to or stored on developer servers.</li>
-      </ul>
-
-      <h2>2. Data Stored Locally on Your Device</h2>
-      <ul>
-        <li>Credit card profiles you add (bank name, card name, optional last 4 digits, billing closing day, reward rate, monthly spending cap).</li>
-        <li>Transaction records (manual entries and parsed notification entries) and unmatched alerts awaiting your manual assignment.</li>
-        <li>User-learned auto-matching rules (e.g., last 4 digits or notification title pattern mapped to a card).</li>
-      </ul>
-
-      <h2>3. Optional Cloud Backup (Google Drive)</h2>
-      <p>If you choose to use the optional backup feature, CardMax stores your backup file solely inside your own personal Google Drive account using Google's official APIs. The developer cannot view, access, or sell your backup data.</p>
-
-      <h2>4. Optional In-App Feedback</h2>
-      <p>When you voluntarily submit a bug report or feedback inside the app, CardMax sends only the information you choose to submit—category, message description, app version, device model, Android version, and your optional reply email address—to our feedback relay (Google Apps Script) solely to diagnose issues and respond to your inquiry.</p>
-
-      <h2>5. Third-Party Services &amp; Data Sharing</h2>
-      <p>We do not sell your personal data. CardMax integrates the following third-party services, each governed by its own privacy policy:</p>
-      <ul>
-        <li><strong>Google AdMob (Advertising):</strong> Used in the free version to display banner/interstitial ads. AdMob may collect device identifiers (such as Google Advertising ID), approximate location (derived from IP), and ad interaction diagnostics. AdMob ads are disabled for active CardMax Pro subscribers. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
-        <li><strong>Google Play Billing (In-App Purchases):</strong> Used to process optional Pro subscriptions (<code>cardmax_pro</code>) and one-time tips. All payment details are handled directly by Google Play; CardMax never receives or stores your payment card numbers.</li>
-        <li><strong>Card Artwork Loading:</strong> Public card images may be fetched over HTTPS and cached locally on your device. No personal identifiers are sent with these requests.</li>
-      </ul>
-
-      <h2>6. Data Retention &amp; Deletion</h2>
-      <p>Because your financial tracking data is stored locally on your device, you have full control at all times: you may delete individual transactions, cards, or learned rules within the app, revoke Notification Access in Android Settings, or clear app storage / uninstall CardMax to permanently erase all local data. If you submitted feedback with your email and wish to have it deleted, contact us using the method below.</p>
-
-      <h2>7. Security</h2>
-      <p>All network communications (such as optional feedback submission, ads, billing, and card image fetching) use encrypted HTTPS/TLS connections. Local records are isolated inside Android's standard application sandbox.</p>
-
-      <h2>8. Children's Privacy</h2>
-      <p>CardMax is not directed to children under the age of 13 (or the minimum age required in your jurisdiction), and we do not knowingly collect personal information from children.</p>
-
-      <h2>9. Changes to This Policy</h2>
-      <p>We may update this Privacy Policy as CardMax evolves. Any changes will be posted on this page with an updated effective date.</p>
-
-      <h2>10. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy or your data, please contact us via the in-app <strong>More &amp; Tools → Report Bug / Feedback</strong> form (you may optionally include your email address for a reply).</p>
-    </article>
-
-    <!-- ==================== 繁體中文 ==================== -->
-    <article id="lang-zh-TW" lang="zh-TW">
+    <!-- Traditional Chinese Version -->
+    <section id="zh-hant" lang="zh-Hant">
       <h1>隱私權政策</h1>
-      <p class="meta">生效日期：2026 年 12 月 31 日 · 應用程式：<strong>CardMax 刷卡回饋儀表板</strong>（<code>com.akun.cardmax</code>）</p>
+      <p class="meta">
+        應用程式名稱：<strong>CardMax 刷卡回饋儀表板（CardMax Rewards）</strong><br>
+        套件名稱：<strong>com.akun.cardmax</strong><br>
+        開發者：<strong>Akun</strong><br>
+        最後更新日期：2026 年 12 月 31 日
+      </p>
+
+      <p>本隱私權政策說明 <strong>Akun</strong>（以下簡稱「我們」）在您使用 <strong>CardMax 刷卡回饋儀表板</strong>（以下簡稱「本應用程式」）時，如何處理、儲存及透過第三方服務收集與分享相關資料。使用本應用程式即表示您同意本政策所述之做法。</p>
 
       <div class="highlight">
-        <strong>隱私優先承諾：</strong>CardMax 不要求註冊帳號、不需要輸入網銀帳密，所有刷卡通知均<strong>僅在您的裝置本機端即時處理</strong>。我們絕不會將您的消費明細、通知內容或私人訊息上傳至開發者伺服器。
+        <strong>重點摘要：</strong>您的信用卡設定、消費紀錄與銀行通知解析皆在<strong>裝置本機端完成與儲存</strong>，不會上傳至開發者伺服器，我們亦無法存取或販售您的消費資料。您可自行決定是否登入 Google 帳號將加密後的備份檔存至您個人的 Google 雲端硬碟；免費版內含 Google AdMob 廣告，該廣告服務商可能會收集裝置廣告識別碼以顯示廣告。
       </div>
 
-      <h2>1. 我們存取的資訊與處理方式</h2>
+      <h2>1. 本機儲存資料與通知存取權（Notification Access）</h2>
+      <p>本應用程式協助您追蹤各張信用卡的消費金額、帳單週期與回饋上限進度。您在應用程式內建立與記錄的資料（例如卡片名稱、末四碼、消費金額、商家名稱、結帳日與回饋規則）皆<strong>儲存於您的裝置本機儲存空間中</strong>。</p>
       <ul>
-        <li><strong>通知存取權（<code>NotificationListenerService</code>）：</strong>在您明確授權後，CardMax 僅會讀取支援的銀行 App、行動錢包（如 Google Wallet、Samsung Pay）、LINE 銀行推播，或您自行教導記住的 App 通知，擷取消費金額、商家名稱、時間與卡號末四碼（選填），用於在本機紀錄未出帳金額。</li>
-        <li><strong>敏感資訊過濾：</strong>一次性驗證碼（OTP）、動態密碼、廣告推播與非交易訊息將自動忽略，不會被儲存。</li>
-        <li><strong>不上傳伺服器：</strong>通知文字與消費紀錄僅儲存於您裝置的私密本機資料庫（Room/SQLite），不會傳送給開發者。</li>
+        <li><strong>通知讀取權限：</strong>若您選擇開啟 Android「通知存取權」，本應用程式僅會在<strong>裝置本機端即時解析</strong>銀行 App、LINE 或行動支付的刷卡推播通知，以自動建立消費紀錄。通知內容<strong>絕不會</strong>傳送至開發者伺服器或任何第三方。</li>
+        <li><strong>不收集敏感憑證：</strong>本應用程式<strong>不會</strong>要求、收集或儲存您的完整信用卡卡號、安全碼（CVV）、有效期限或網路銀行帳號密碼。</li>
+        <li><strong>CSV 匯出：</strong>您可自行選擇將消費明細匯出為 CSV 檔案至您指定的本機位置，相關檔案完全由您自行保管。</li>
       </ul>
 
-      <h2>2. 儲存於您裝置本機的資料</h2>
+      <h2>2. Google 登入與 Google 雲端硬碟加密備份（選用功能）</h2>
+      <p>本應用程式提供選用的雲端備份與換機還原功能。僅在您主動點選登入 Google 帳號並授權後才會啟用：</p>
       <ul>
-        <li>您新增的信用卡設定（銀行名稱、卡名、選填卡號末四碼、結帳日、回饋率與每月上限）。</li>
-        <li>交易紀錄（手動記帳與通知自動解析之紀錄）及尚未歸類的待處理通知。</li>
-        <li>您手動歸類後建立的自動學習規則（例如末四碼或標題關鍵字對應卡片）。</li>
+        <li><strong>授權範圍：</strong>僅請求 Google 帳號電子郵件資訊及 <code>https://www.googleapis.com/auth/drive.appdata</code> 權限。本應用程式<strong>只能存取</strong>您個人 Google 雲端硬碟中專屬於本應用程式的隱藏應用程式資料夾，無法讀取、修改或刪除您 Google 雲端硬碟中的其他檔案。</li>
+        <li><strong>端對端本機加密：</strong>在您點選「備份」時，資料會先在裝置上進行 <strong>AES-256-GCM 加密</strong>，再上傳至您自己的 Google 雲端硬碟；開發者無法存取或解密您的雲端備份檔。</li>
+        <li><strong>Google API 資料使用規範：</strong>本應用程式對透過 Google API 取得之資訊的使用與傳輸，完全遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API 服務使用者資料政策（含「有限使用」規定）</a>。</li>
       </ul>
 
-      <h2>3. 選用功能：Google 雲端硬碟備份</h2>
-      <p>若您主動啟用備份功能，備份檔案僅會透過 Google 官方 API 儲存在您個人的 Google 雲端硬碟帳號內。開發者無法檢視、存取或販售您的備份資料。</p>
-
-      <h2>4. 選用功能：App 內意見回饋與錯誤回報</h2>
-      <p>當您主動在 App 內送出回報或建議時，CardMax 僅會傳送您自行填寫與同意的資訊（問題分類、描述內容、App 版本、裝置型號、Android 版本與選填的回覆信箱）至我們的回報轉寄服務（Google Apps Script），僅用於排查問題與回覆您的疑問。</p>
-
-      <h2>5. 第三方服務與資料分享</h2>
-      <p>我們不會販售您的個人資料。本應用程式整合以下第三方服務，各服務均受其各自隱私權政策規範：</p>
+      <h2>3. 第三方廣告服務（Google AdMob）</h2>
+      <p>為維持免費版本的運作，本應用程式（未訂閱 Pro 免廣告方案時）整合了 <strong>Google AdMob</strong> 顯示橫幅與插頁式廣告。Google AdMob 及其廣告合作夥伴可能會透過內嵌 SDK 自動收集、處理並分享以下類型的裝置與使用資料：</p>
       <ul>
-        <li><strong>Google AdMob（廣告服務）：</strong>免費版用於顯示橫幅與插頁式廣告。AdMob 可能會收集裝置識別碼（如廣告 ID）、約略位置（來自 IP）與廣告互動診斷資訊。訂閱 CardMax Pro 後將關閉廣告。詳見 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隱私權政策</a>。</li>
-        <li><strong>Google Play Billing（應用程式內購買）：</strong>用於處理 Pro 訂閱（<code>cardmax_pro</code>）與選用小額贊助。所有付款資訊皆由 Google Play 安全處理，CardMax 無法取得或儲存您的付款卡號。</li>
-        <li><strong>卡面圖片載入：</strong>透過 HTTPS 載入公開的信用卡面圖片並快取於本機，請求過程不會夾帶個人身分識別資訊。</li>
+        <li><strong>裝置或其他識別碼：</strong>例如 Android 廣告 ID（AAID / <code>AD_ID</code>）。</li>
+        <li><strong>概略位置資訊：</strong>由您的 IP 位址推估的大致地區，用於投放相關廣告。</li>
+        <li><strong>應用程式互動與診斷資料：</strong>廣告曝光次數、點擊互動、應用程式當機紀錄與效能診斷資訊，用於廣告成效評估、頻率上限控制及防止廣告詐欺。</li>
+      </ul>
+      <p>關於 Google 如何使用合作夥伴應用程式所收集的資料，請參閱：</p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 如何運用使用 Google 服務之網站或應用程式所收集的資訊</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a></li>
       </ul>
 
-      <h2>6. 資料保存與刪除權</h2>
-      <p>您可隨時完全掌控本機資料：可在 App 內刪除單筆交易、信用卡或已學習的自動歸類規則，亦可於 Android 系統設定撤銷「通知存取權」，或透過清除應用程式資料／解除安裝 App 永久刪除所有本機資料。若您曾附上聯絡信箱送出回饋並希望刪除該紀錄，請透過下方方式聯繫我們。</p>
+      <h2>4. 應用程式內購與訂閱（Google Play Billing）</h2>
+      <p>本應用程式提供選用的免廣告 Pro 訂閱與小額贊助功能。所有付款與訂閱驗證皆完全由 <strong>Google Play 帳款服務</strong>安全處理，本應用程式不會存取或儲存您的付款卡號或財務帳戶資訊。</p>
 
-      <h2>7. 資料安全</h2>
-      <p>所有網路連線（回報送出、廣告、付款驗證與圖片載入）均採用加密 HTTPS/TLS 傳輸；本機資料則受 Android 應用程式沙盒機制保護。</p>
+      <h2>5. 問題回報與意見回饋（選用功能）</h2>
+      <p>當您主動使用應用程式內的「問題回報／意見回饋」功能並點選送出時，僅會傳送您自行填寫的回報內容、選填的回覆信箱，以及基本裝置型號與 App 版本資訊，專門用於協助除錯與回覆您的問題，不會作為其他用途。</p>
 
-      <h2>8. 兒童隱私</h2>
-      <p>CardMax 並非針對 13 歲以下（或您所在地區法定最低年齡以下）之兒童設計，我們不會刻意收集兒童的個人資料。</p>
+      <h2>6. 資料分享對象類型</h2>
+      <p>除上述由您主動授權使用之 Google 服務（Google AdMob、Google Drive 備份、Google Play 帳款服務）及您主動送出之意見回饋外，我們不會將任何使用者資料出售、出租或分享給其他第三方。</p>
 
-      <h2>9. 政策修訂</h2>
-      <p>我們可能隨功能更新而修訂本隱私權政策，修訂後的內容與最新生效日期將公布於本頁面。</p>
+      <h2>7. 您的隱私權選擇與資料刪除方式</h2>
+      <ul>
+        <li><strong>刪除本機資料：</strong>您可隨時在應用程式內刪除單筆或全部紀錄，或透過裝置「設定 → 應用程式 → CardMax → 清除儲存空間」或解除安裝本應用程式，永久移除所有本機資料。</li>
+        <li><strong>刪除雲端備份與撤銷 Google 授權：</strong>您可隨時在應用程式內登出 Google 帳號，或前往您的 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 帳戶第三方存取權設定</a> 移除本應用程式權限，並於 Google 雲端硬碟「設定 → 管理應用程式」中刪除隱藏的應用程式備份資料。</li>
+        <li><strong>關閉通知讀取權限：</strong>您可隨時於 Android 裝置「設定 → 通知 → 裝置和應用程式通知」關閉本應用程式的通知存取權。</li>
+        <li><strong>管理個人化廣告：</strong>您可於 Android 裝置前往「設定 → Google → 廣告」重設或刪除廣告 ID，或停用個人化廣告。</li>
+      </ul>
+
+      <h2>8. 兒童隱私權</h2>
+      <p>本應用程式之設計對象為一般成年使用者，不以 13 歲以下（或您所在地區法定數位同意年齡以下）兒童為目標對象，亦不會刻意收集兒童的個人資料。</p>
+
+      <h2>9. 隱私權政策之修訂</h2>
+      <p>我們可能會因應法規變動或應用程式功能調整而更新本隱私權政策。更新後的條款將直接公佈於本網頁並更新頁面頂端的「最後更新日期」，建議您定期查閱。</p>
 
       <h2>10. 聯絡我們</h2>
-      <p>若您對本隱私權政策或個人資料處理有任何疑問，請透過 App 內的<strong>「更多與工具 → 回報 Bug / 意見回饋」</strong>聯繫我們（可選填您的聯絡信箱以便回覆）。</p>
-    </article>
+      <p>如對本隱私權政策或資料處理方式有任何疑問，請透過以下方式聯繫開發者：</p>
+      <ul>
+        <li>開發者：<strong>Akun</strong></li>
+        <li>電子郵件：<a href="mailto:akunsupport52@gmail.com">akunsupport52@gmail.com</a></li>
+      </ul>
+    </section>
 
-    <!-- ==================== 日本語 ==================== -->
-    <article id="lang-ja" lang="ja">
+    <hr class="divider">
+
+    <!-- English Version -->
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        App Name: <strong>CardMax Rewards (CardMax 刷卡回饋儀表板)</strong><br>
+        Package Name: <strong>com.akun.cardmax</strong><br>
+        Developer: <strong>Akun</strong><br>
+        Last Updated: December 31, 2026
+      </p>
+
+      <p>This Privacy Policy explains how <strong>Akun</strong> ("we", "our", or "us") handles information when you use the mobile application <strong>CardMax Rewards</strong> (the "App"). By using the App, you agree to the practices described in this policy.</p>
+
+      <div class="highlight">
+        <strong>Summary:</strong> Your credit card settings, spending records, and bank notification parsing are processed and stored <strong>locally on your device</strong>. We never upload your spending or notification content to our servers, nor do we sell your data. You may optionally sign in with Google to save an encrypted backup to your own private Google Drive App Data folder. The free version displays ads via Google AdMob, which may collect device identifiers to serve ads.
+      </div>
+
+      <h2>1. Local Data Storage &amp; Notification Access</h2>
+      <p>The App helps you track credit card spending, billing cycles, and cashback/reward caps. All records you create (such as card names, optional last 4 digits, transaction amounts, merchant names, billing days, and reward rules) are stored <strong>exclusively in your device's local storage</strong>.</p>
+      <ul>
+        <li><strong>Notification Listener Permission:</strong> If you enable Android Notification Access, the App parses bank app, LINE, or digital wallet spending alerts <strong>strictly on-device</strong> to log transactions automatically. Notification content is <strong>never</strong> transmitted to developer servers or third parties.</li>
+        <li><strong>No Sensitive Credentials:</strong> The App does <strong>not</strong> ask for, collect, or store full credit card numbers, CVV codes, expiration dates, or bank login credentials.</li>
+        <li><strong>CSV Export:</strong> When you choose to export transactions to CSV, the file is saved directly to the location you choose on your device.</li>
+      </ul>
+
+      <h2>2. Optional Google Sign-In &amp; Encrypted Google Drive Backup</h2>
+      <p>The App offers an optional cloud backup and restore feature, activated only when you explicitly sign in with your Google account:</p>
+      <ul>
+        <li><strong>Scope Used:</strong> The App requests your Google account email and the <code>https://www.googleapis.com/auth/drive.appdata</code> scope only. It can access <strong>only</strong> its own hidden App Data folder inside your personal Google Drive and cannot view, modify, or delete any other files in your Drive.</li>
+        <li><strong>Client-Side Encryption:</strong> Before uploading, your backup data is encrypted locally on your device using <strong>AES-256-GCM</strong>. The developer cannot access or decrypt your backup file.</li>
+        <li><strong>Google API Limited Use Compliance:</strong> The App's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+      </ul>
+
+      <h2>3. Third-Party Advertising Services (Google AdMob)</h2>
+      <p>To keep the free version available, the App (when not subscribed to Ad-Free Pro) integrates <strong>Google AdMob</strong> to display banner and interstitial advertisements. Google AdMob and its certified ad partners may automatically collect and share the following categories of data via its SDK:</p>
+      <ul>
+        <li><strong>Device or Other IDs:</strong> Such as the Android Advertising ID (AAID / <code>AD_ID</code>).</li>
+        <li><strong>Approximate Location:</strong> General location inferred from your IP address for ad delivery and compliance.</li>
+        <li><strong>App Interactions and Diagnostics:</strong> Ad impressions, clicks, crash logs, and performance diagnostics used for ad measurement, frequency capping, and fraud prevention.</li>
+      </ul>
+      <p>To learn more about how Google uses data from partner apps, please review:</p>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      </ul>
+
+      <h2>4. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
+      <p>Optional Ad-Free Pro subscriptions and one-time developer tips are processed securely through <strong>Google Play Billing</strong>. The App does not receive or store your payment card numbers or financial account details.</p>
+
+      <h2>5. Optional Bug Reports &amp; Feedback</h2>
+      <p>If you choose to submit a bug report or feedback inside the App, only the message you enter, your optional reply email, and basic app version / device model information are sent solely for troubleshooting and responding to your inquiry.</p>
+
+      <h2>6. Data Sharing</h2>
+      <p>We do not sell or rent your personal or spending data. Aside from the Google services described above (Google AdMob, optional Google Drive backup, and Google Play Billing) and any feedback you explicitly submit, we do not share your data with third parties.</p>
+
+      <h2>7. Your Choices and Data Deletion</h2>
+      <ul>
+        <li><strong>Deleting Local Data:</strong> You can delete individual or all entries inside the App at any time, or permanently remove all local data by clearing the App's storage in your device settings or uninstalling the App.</li>
+        <li><strong>Deleting Cloud Backups &amp; Revoking Access:</strong> You may sign out of Google inside the App at any time, revoke access in your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions</a>, and delete the hidden App Data backup via Google Drive <em>Settings → Manage apps</em>.</li>
+        <li><strong>Revoking Notification Access:</strong> You can disable Notification Access for the App at any time in Android <em>Settings → Notifications → Device &amp; app notifications</em>.</li>
+        <li><strong>Managing Personalized Ads:</strong> On Android, go to <em>Settings → Google → Ads</em> to reset or delete your Advertising ID or opt out of ad personalization.</li>
+      </ul>
+
+      <h2>8. Children's Privacy</h2>
+      <p>The App is intended for general adult audiences and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+      <h2>9. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy from time to time to reflect changes in legal requirements or App features. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer:</p>
+      <ul>
+        <li>Developer: <strong>Akun</strong></li>
+        <li>Email: <a href="mailto:akunsupport52@gmail.com">akunsupport52@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Japanese Version -->
+    <section id="ja" lang="ja">
       <h1>プライバシーポリシー</h1>
-      <p class="meta">発効日：2026年12月31日 · アプリ名：<strong>CardMax カード上限管理</strong>（<code>com.akun.cardmax</code>）</p>
+      <p class="meta">
+        アプリ名：<strong>CardMax カード還元管理（CardMax Rewards）</strong><br>
+        パッケージ名：<strong>com.akun.cardmax</strong><br>
+        開発者：<strong>Akun</strong><br>
+        最終更新日：2026年12月31日
+      </p>
+
+      <p>本プライバシーポリシーは、<strong>Akun</strong>（以下「当方」）が提供するモバイルアプリケーション <strong>CardMax カード還元管理</strong>（以下「本アプリ」）における情報の取り扱い、保存、および第三者サービスによるデータ収集・共有について説明するものです。本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。</p>
 
       <div class="highlight">
-        <strong>プライバシー最優先：</strong>CardMax はアカウント登録や銀行ログイン情報を一切必要としません。銀行アプリ等の通知は<strong>お使いの端末内でのみ処理</strong>され、取引明細や通知本文を開発者のサーバーへ送信することは決してありません。
+        <strong>概要：</strong>クレジットカード設定、利用履歴、および銀行通知の解析はすべて<strong>お客様の端末内（ローカル）</strong>で処理・保存されます。利用履歴や通知内容が開発者のサーバーへ送信されたり、販売されたりすることはありません。Google アカウントにログインした場合のみ、暗号化されたバックアップがお客様ご自身の Google ドライブ専用フォルダに保存されます。無料版では Google AdMob により広告が表示され、広告配信のため端末識別子が収集される場合があります。
       </div>
 
-      <h2>1. アクセスする情報と処理方法</h2>
+      <h2>1. 端末内保存データと通知へのアクセス権限</h2>
+      <p>本アプリはクレジットカードの利用額、締め日サイクル、還元上限の進捗を管理するためのアプリです。登録された情報（カード名、任意の下4桁、利用金額、店舗名、締め日、還元ルール等）は<strong>お客様の端末内にのみ保存されます</strong>。</p>
       <ul>
-        <li><strong>通知へのアクセス（<code>NotificationListenerService</code>）：</strong>ユーザーの明示的な許可のもと、対応する銀行アプリ、デジタルウォレット（Google Wallet、Samsung Pay）、LINE公式銀行通知、およびユーザーが学習させたアプリからの通知のみを読み取り、金額・加盟店名・日時・カード下4桁（任意）を抽出して端末内に記録します。</li>
-        <li><strong>機密情報の除外：</strong>ワンタイムパスワード（OTP）、認証コード、広告、取引以外のメッセージは自動的に除外され、保存されません。</li>
-        <li><strong>サーバー送信なし：</strong>通知内容および取引履歴は端末内のローカルデータベース（Room/SQLite）のみに保存されます。</li>
+        <li><strong>通知へのアクセス（Notification Access）：</strong>お客様が Android の通知アクセス権限を許可した場合、本アプリは銀行アプリ・LINE・決済アプリの通知を<strong>端末内でのみ解析</strong>して自動記録します。通知内容が開発者サーバーや第三者へ送信されることはありません。</li>
+        <li><strong>機密情報の非収集：</strong>カード番号全体、セキュリティコード（CVV）、有効期限、銀行のログイン情報を要求・収集・保存することは一切ありません。</li>
+        <li><strong>CSV エクスポート：</strong>利用明細を CSV ファイルとして書き出す場合、ファイルはお客様が指定した保存先にのみ出力されます。</li>
       </ul>
 
-      <h2>2. 端末内に保存されるデータ</h2>
+      <h2>2. Google ログインと Google ドライブ暗号化バックアップ（任意機能）</h2>
+      <p>本アプリは、お客様が明示的に Google アカウントでログイン・承認した場合のみクラウドバックアップ・復元機能を提供します。</p>
       <ul>
-        <li>登録したカード設定（銀行名、カード名、任意の下4桁、締め日、還元率、月間上限額）。</li>
-        <li>取引履歴（手動入力・通知解析）およびカード未割り当ての保留通知。</li>
-        <li>ユーザーが手動割り当て時に記憶させた自動分類ルール。</li>
+        <li><strong>使用する権限：</strong>Google アカウントのメールアドレスおよび <code>https://www.googleapis.com/auth/drive.appdata</code> のみを要求します。本アプリはお客様個人の Google ドライブ内にある本アプリ専用の隠しフォルダのみにアクセスでき、他のファイルを参照・変更・削除することはできません。</li>
+        <li><strong>端末側での暗号化：</strong>バックアップデータはアップロード前に端末内で <strong>AES-256-GCM</strong> により暗号化されます。開発者がバックアップファイルへアクセス・復号することはできません。</li>
+        <li><strong>Google API 制限付き使用の遵守：</strong>Google API から取得した情報の利用および転送は、<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API サービスのユーザーデータに関するポリシー（制限付き使用要件を含む）</a>に準拠します。</li>
       </ul>
 
-      <h2>3. 任意のクラウドバックアップ（Google ドライブ）</h2>
-      <p>バックアップ機能をご利用の場合、データは Google 公式 API を通じてユーザーご自身の Google ドライブにのみ保存されます。開発者が閲覧・取得・販売することはできません。</p>
-
-      <h2>4. 任意のフィードバック送信</h2>
-      <p>アプリ内から不具合報告やご意見をお送りいただく場合、選択されたカテゴリ・本文・アプリバージョン・端末モデル・OSバージョン・任意の返信先メールアドレスのみが Google Apps Script を介して送信され、問題解決とご返信の目的以外には使用されません。</p>
-
-      <h2>5. 第三者サービスとデータ共有</h2>
-      <p>当社は個人データを販売しません。本アプリは以下の第三者サービスを利用しており、それぞれ独自のプライバシーポリシーが適用されます。</p>
+      <h2>3. 第三者広告サービス（Google AdMob）</h2>
+      <p>無料版を提供するため、Pro（広告非表示）未加入時は <strong>Google AdMob</strong> を利用してバナー広告およびインタースティシャル広告を表示します。Google AdMob およびその認定パートナーは SDK を通じて以下のデータを自動的に収集・処理する場合があります。</p>
       <ul>
-        <li><strong>Google AdMob（広告）：</strong>無料版でバナー／インタースティシャル広告を表示します。広告ID、IPに基づくおおよその位置情報、診断情報が収集される場合があります。CardMax Pro 登録中は広告が表示されません。<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
-        <li><strong>Google Play Billing（アプリ内課金）：</strong>Pro サブスクリプション（<code>cardmax_pro</code>）および任意の応援決済に使用されます。決済カード情報は Google Play が管理し、本アプリは取得・保持しません。</li>
-        <li><strong>カード画像の読み込み：</strong>公開されているカードデザイン画像を HTTPS で取得し端末にキャッシュします。個人識別情報は送信されません。</li>
+        <li><strong>端末またはその他の ID：</strong>Android 広告 ID（AAID / <code>AD_ID</code>）など。</li>
+        <li><strong>おおよその位置情報：</strong>IP アドレスから推定される地域情報（広告配信・コンプライアンス目的）。</li>
+        <li><strong>アプリ操作および診断情報：</strong>広告表示回数、クリック、クラッシュログ、パフォーマンス診断（効果測定・不正防止目的）。</li>
+      </ul>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
       </ul>
 
-      <h2>6. データの保持と削除</h2>
-      <p>アプリ内から個別の取引・カード・学習ルールをいつでも削除できます。また、Android 設定から通知アクセスを無効化したり、アプリのストレージ消去／アンインストールを行うことで、端末内のすべてのデータを完全に削除できます。</p>
+      <h2>4. アプリ内課金・サブスクリプション（Google Play Billing）</h2>
+      <p>任意の広告非表示 Pro サブスクリプションや開発支援（チップ）の決済は、すべて <strong>Google Play の課金システム</strong>を通じて安全に処理されます。本アプリが決済カード番号等の金融情報を取得・保存することはありません。</p>
 
-      <h2>7. セキュリティ・お子様のプライバシー・改定</h2>
-      <p>すべての通信は HTTPS/TLS で暗号化されます。本アプリは13歳未満のお子様を対象としておらず、意図的に個人情報を収集することはありません。本ポリシーは必要に応じて本ページで更新されます。</p>
+      <h2>5. 不具合報告・フィードバック（任意機能）</h2>
+      <p>お客様がアプリ内から不具合報告・ご意見を手動送信した場合のみ、入力された本文、任意の返信先メールアドレス、および基本的なアプリバージョン・端末モデル情報がサポート・不具合調査の目的でのみ送信されます。</p>
 
-      <h2>8. お問い合わせ</h2>
-      <p>本ポリシーに関するご質問は、アプリ内の<strong>「その他・ツール → バグ報告 / フィードバック」</strong>よりお問い合わせください（ご返信希望の場合はメールアドレスを任意でご入力ください）。</p>
-    </article>
+      <h2>6. データの共有</h2>
+      <p>当方がお客様の個人データや利用履歴を販売・貸与することはありません。上記 Google サービス（AdMob、任意の Google ドライブバックアップ、Google Play Billing）およびお客様が明示的に送信したフィードバックを除き、第三者へ共有することはありません。</p>
 
-    <!-- ==================== 한국어 ==================== -->
-    <article id="lang-ko" lang="ko">
+      <h2>7. お客様の選択とデータ削除方法</h2>
+      <ul>
+        <li><strong>端末内データの削除：</strong>アプリ内から履歴を削除するか、Android の「設定 → アプリ → CardMax → ストレージを削除」またはアンインストールにより、すべての端末内データを完全に削除できます。</li>
+        <li><strong>クラウドバックアップ削除と連携解除：</strong>アプリ内からログアウトできるほか、<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google アカウントのアクセス権限設定</a>から連携を解除し、Google ドライブの「設定 → アプリの管理」から隠しバックアップデータを削除できます。</li>
+        <li><strong>通知アクセスの無効化：</strong>Android の「設定 → 通知 → デバイスとアプリの通知」からいつでも権限をオフにできます。</li>
+        <li><strong>パーソナライズ広告の管理：</strong>Android の「設定 → Google → 広告」から広告 ID のリセット・削除が可能です。</li>
+      </ul>
+
+      <h2>8. お子様のプライバシー</h2>
+      <p>本アプリは一般の成人ユーザーを対象としており、13歳未満（またはお住まいの地域の法定年齢未満）のお子様を対象としておらず、意図的にお子様の個人情報を収集することはありません。</p>
+
+      <h2>9. プライバシーポリシーの改定</h2>
+      <p>法令の変更や機能追加に伴い、本ポリシーを改定する場合があります。改定内容は本ページに公開し、上部の「最終更新日」を更新します。</p>
+
+      <h2>10. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問は、以下までご連絡ください。</p>
+      <ul>
+        <li>開発者：<strong>Akun</strong></li>
+        <li>メール：<a href="mailto:akunsupport52@gmail.com">akunsupport52@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Korean Version -->
+    <section id="ko" lang="ko">
       <h1>개인정보 처리방침</h1>
-      <p class="meta">시행일: 2026년 12월 31일 · 앱: <strong>CardMax 카드 한도 관리</strong> (<code>com.akun.cardmax</code>)</p>
+      <p class="meta">
+        앱 이름: <strong>CardMax 카드 혜택 관리 (CardMax Rewards)</strong><br>
+        패키지 이름: <strong>com.akun.cardmax</strong><br>
+        개발자: <strong>Akun</strong><br>
+        최종 업데이트: 2026년 12월 31일
+      </p>
+
+      <p>본 개인정보 처리방침은 <strong>Akun</strong>(이하 "당사")이 제공하는 모바일 애플리케이션 <strong>CardMax 카드 혜택 관리</strong>(이하 "앱")를 사용하실 때 정보가 어떻게 처리, 저장되며 제3자 서비스를 통해 수집·공유되는지 설명합니다. 앱을 사용하시면 본 방침에 동의하는 것으로 간주됩니다.</p>
 
       <div class="highlight">
-        <strong>개인정보 우선 원칙:</strong> CardMax은 회원가입이나 은행 로그인 정보를 요구하지 않으며, 카드 결제 알림은 <strong>오직 사용자의 기기 내에서만 처리</strong>됩니다. 거래 내역이나 알림 원문은 개발자 서버로 전송되지 않습니다.
+        <strong>핵심 요약:</strong> 신용카드 설정, 결제 내역 및 은행 알림 분석은 모두 <strong>사용자 기기 내부(로컬)</strong>에서만 처리 및 저장됩니다. 결제 내역이나 알림 내용은 개발자 서버로 전송되거나 판매되지 않습니다. 사용자가 직접 Google 로그인을 선택한 경우에만 암호화된 백업 파일이 사용자 개인의 Google 드라이브 숨김 폴더에 저장됩니다. 무료 버전에는 Google AdMob 광고가 포함되어 있으며, 광고 제공을 위해 기기 광고 ID가 수집될 수 있습니다.
       </div>
 
-      <h2>1. 접근하는 정보 및 처리 방식</h2>
+      <h2>1. 기기 내 저장 데이터 및 알림 접근 권한</h2>
+      <p>앱은 신용카드별 결제 금액, 결제 주기 및 적립 한도를 관리하도록 돕습니다. 사용자가 입력하거나 기록한 모든 데이터(카드 이름, 선택적 뒤 4자리, 결제 금액, 가맹점명, 결제일, 혜택 규칙 등)는 <strong>기기 내부 저장소에만 보관</strong>됩니다.</p>
       <ul>
-        <li><strong>알림 접근 권한 (<code>NotificationListenerService</code>):</strong> 사용자의 명시적 동의 하에 지원되는 은행 앱, 디지털 지갑(Google Wallet, Samsung Pay), LINE 은행 알림 및 사용자가 직접 학습시킨 앱의 알림만 읽어 금액, 가맹점명, 시간, 카드 끝자리(선택)를 추출해 기기에 로컬 저장합니다.</li>
-        <li><strong>민감 정보 필터링:</strong> 일회용 비밀번호(OTP), 인증번호, 광고 및 일반 메시지는 자동으로 무시되며 저장되지 않습니다.</li>
-        <li><strong>서버 업로드 없음:</strong> 모든 결제 알림과 거래 기록은 기기의 로컬 데이터베이스(Room/SQLite)에만 보관됩니다.</li>
+        <li><strong>알림 접근 권한(Notification Access):</strong> 사용자가 Android 알림 접근 권한을 허용한 경우, 앱은 은행 앱·LINE·간편결제 알림을 <strong>기기 내에서만 실시간 분석</strong>하여 자동 기록합니다. 알림 내용은 개발자 서버나 제3자에게 절대 전송되지 않습니다.</li>
+        <li><strong>민감 정보 미수집:</strong> 앱은 전체 신용카드 번호, CVC/CVV, 유효기간 또는 은행 로그인 정보를 요구·수집·저장하지 않습니다.</li>
+        <li><strong>CSV 내보내기:</strong> 사용자가 결제 내역을 CSV로 내보낼 경우, 파일은 사용자가 직접 선택한 기기 위치에만 저장됩니다.</li>
       </ul>
 
-      <h2>2. 기기에 저장되는 데이터</h2>
+      <h2>2. Google 로그인 및 Google 드라이브 암호화 백업 (선택 기능)</h2>
+      <p>앱은 사용자가 직접 Google 계정으로 로그인하고 권한을 부여한 경우에만 클라우드 백업 및 복원 기능을 제공합니다.</p>
       <ul>
-        <li>등록한 카드 정보(은행명, 카드명, 선택적 끝 4자리, 결제 마감일, 적립률, 월간 한도).</li>
-        <li>거래 기록(수동 입력 및 자동 인식 기록) 및 미분류 알림 목록.</li>
-        <li>사용자가 저장한 자동 분류 학습 규칙.</li>
+        <li><strong>요청 권한 범위:</strong> Google 계정 이메일과 <code>https://www.googleapis.com/auth/drive.appdata</code> 범위만 요청합니다. 앱은 사용자 개인 Google 드라이브 내 본 앱 전용 숨김 폴더에만 접근할 수 있으며, 다른 파일은 조회·수정·삭제할 수 없습니다.</li>
+        <li><strong>기기 내 암호화:</strong> 백업 데이터는 업로드 전 기기에서 <strong>AES-256-GCM</strong> 방식으로 암호화되며, 개발자는 백업 파일에 접근하거나 복호화할 수 없습니다.</li>
+        <li><strong>Google API 제한적 사용 준수:</strong> Google API로부터 수신한 정보의 사용 및 전송은 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API 서비스 사용자 데이터 정책(제한적 사용 요건 포함)</a>을 준수합니다.</li>
       </ul>
 
-      <h2>3. 선택적 Google 드라이브 백업</h2>
-      <p>백업 기능을 사용하는 경우 데이터는 Google 공식 API를 통해 사용자 본인의 Google 드라이브에만 저장되며, 개발자는 이를 열람하거나 접근할 수 없습니다.</p>
-
-      <h2>4. 선택적 인앱 피드백</h2>
-      <p>앱 내에서 버그 신고 또는 제안을 직접 제출하는 경우에만 분류, 내용, 앱 버전, 기기 모델, Android 버전, 선택적 회신 이메일이 Google Apps Script를 통해 전달되며 문제 해결 및 회신 용도로만 사용됩니다.</p>
-
-      <h2>5. 제3자 서비스 및 데이터 공유</h2>
-      <p>당사는 개인정보를 판매하지 않으며, 다음 제3자 서비스를 사용합니다:</p>
+      <h2>3. 제3자 광고 서비스 (Google AdMob)</h2>
+      <p>무료 버전 운영을 위해 광고 제거 Pro를 구독하지 않은 경우 <strong>Google AdMob</strong>을 통해 배너 및 전면 광고를 표시합니다. Google AdMob 및 인증 광고 파트너는 SDK를 통해 다음 정보를 자동 수집·처리할 수 있습니다.</p>
       <ul>
-        <li><strong>Google AdMob (광고):</strong> 무료 버전 광고 표시를 위해 광고 ID, 대략적 위치(IP 기반), 진단 정보를 수집할 수 있습니다. CardMax Pro 구독 시 광고가 표시되지 않습니다. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
-        <li><strong>Google Play Billing (인앱 결제):</strong> Pro 구독(<code>cardmax_pro</code>) 및 후원 결제를 처리합니다. 결제 카드 정보는 Google Play에서 안전하게 관리됩니다.</li>
-        <li><strong>카드 이미지 로드:</strong> 공개 카드 이미지를 HTTPS로 불러와 기기에 캐시하며 개인정보는 전송되지 않습니다.</li>
+        <li><strong>기기 또는 기타 ID:</strong> Android 광고 ID(AAID / <code>AD_ID</code>) 등</li>
+        <li><strong>대략적 위치 정보:</strong> IP 주소를 기반으로 추정된 지역 정보(광고 게재 및 규정 준수 목적)</li>
+        <li><strong>앱 상호작용 및 진단 정보:</strong> 광고 노출, 클릭, 비정상 종료 로그, 성능 진단(성과 측정 및 부정 행위 방지 목적)</li>
+      </ul>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 서비스를 사용하는 사이트 또는 앱의 정보를 Google에서 사용하는 방법</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
       </ul>
 
-      <h2>6. 데이터 보관, 삭제 및 보안</h2>
-      <p>앱 내에서 거래·카드·학습 규칙을 언제든 삭제할 수 있으며, Android 설정에서 알림 권한을 해제하거나 앱 데이터 삭제/제거 시 모든 로컬 데이터가 영구 삭제됩니다. 모든 네트워크 통신은 HTTPS/TLS로 암호화되며, 본 앱은 만 13세 미만 아동을 대상으로 하지 않습니다.</p>
+      <h2>4. 인앱 결제 및 구독 (Google Play Billing)</h2>
+      <p>선택적 Pro 광고 제거 구독 및 개발자 후원(팁) 결제는 모두 <strong>Google Play 결제 시스템</strong>을 통해 안전하게 처리됩니다. 앱은 결제 카드 번호나 금융 계정 정보를 수신·저장하지 않습니다.</p>
 
-      <h2>7. 문의하기</h2>
-      <p>본 방침에 대한 문의는 앱 내 <strong>「더보기 및 도구 → 버그 신고 / 피드백」</strong> 메뉴를 통해 보내주세요(회신이 필요한 경우 이메일을 선택적으로 입력할 수 있습니다).</p>
-    </article>
+      <h2>5. 버그 제보 및 의견 보내기 (선택 기능)</h2>
+      <p>사용자가 앱 내에서 직접 버그 제보나 피드백을 제출한 경우에만 작성한 내용, 선택적 회신 이메일, 기본 앱 버전 및 기기 모델 정보가 오류 해결 및 답변 목적으로만 전송됩니다.</p>
 
-    <!-- ==================== ESPAÑOL ==================== -->
-    <article id="lang-es" lang="es">
+      <h2>6. 데이터 공유</h2>
+      <p>당사는 사용자의 개인정보나 결제 내역을 판매·대여하지 않습니다. 위에 명시된 Google 서비스(AdMob, 선택적 Google 드라이브 백업, Google Play Billing) 및 사용자가 직접 전송한 피드백 외에는 제3자와 데이터를 공유하지 않습니다.</p>
+
+      <h2>7. 사용자 선택권 및 데이터 삭제 방법</h2>
+      <ul>
+        <li><strong>로컬 데이터 삭제:</strong> 앱 내에서 언제든지 내역을 삭제하거나, 기기 "설정 → 애플리케이션 → CardMax → 저장공간 데이터 삭제" 또는 앱 제거를 통해 모든 로컬 데이터를 영구 삭제할 수 있습니다.</li>
+        <li><strong>클라우드 백업 삭제 및 권한 철회:</strong> 앱 내에서 로그아웃하거나 <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google 계정 권한 설정</a>에서 접근 권한을 취소하고, Google 드라이브 "설정 → 앱 관리"에서 숨김 백업 데이터를 삭제할 수 있습니다.</li>
+        <li><strong>알림 접근 해제:</strong> Android "설정 → 알림 → 기기 및 앱 알림"에서 언제든지 권한을 끌 수 있습니다.</li>
+        <li><strong>맞춤형 광고 관리:</strong> Android "설정 → Google → 광고"에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+      </ul>
+
+      <h2>8. 아동의 개인정보 보호</h2>
+      <p>본 앱은 일반 성인 사용자를 대상으로 하며, 만 13세 미만(또는 거주 지역의 법정 디지털 동의 연령 미만) 아동을 대상으로 하지 않으며 의도적으로 아동의 개인정보를 수집하지 않습니다.</p>
+
+      <h2>9. 개인정보 처리방침 변경</h2>
+      <p>법령 변경이나 앱 기능 업데이트에 따라 본 방침이 수정될 수 있으며, 변경 사항은 본 페이지에 게시되고 상단의 "최종 업데이트" 날짜가 갱신됩니다.</p>
+
+      <h2>10. 문의하기</h2>
+      <p>본 개인정보 처리방침에 대한 문의는 아래로 연락해 주세요.</p>
+      <ul>
+        <li>개발자: <strong>Akun</strong></li>
+        <li>이메일: <a href="mailto:akunsupport52@gmail.com">akunsupport52@gmail.com</a></li>
+      </ul>
+    </section>
+
+    <hr class="divider">
+
+    <!-- Spanish Version -->
+    <section id="es" lang="es">
       <h1>Política de Privacidad</h1>
-      <p class="meta">Fecha de entrada en vigor: 31 de diciembre de 2026 · App: <strong>CardMax</strong> (<code>com.akun.cardmax</code>)</p>
+      <p class="meta">
+        Nombre de la app: <strong>CardMax (CardMax Rewards)</strong><br>
+        Nombre del paquete: <strong>com.akun.cardmax</strong><br>
+        Desarrollador: <strong>Akun</strong><br>
+        Última actualización: 31 de diciembre de 2026
+      </p>
+
+      <p>Esta Política de Privacidad explica cómo <strong>Akun</strong> ("nosotros") gestiona la información cuando utilizas la aplicación móvil <strong>CardMax</strong> (la "App"). Al usar la App, aceptas las prácticas descritas en esta política.</p>
 
       <div class="highlight">
-        <strong>Privacidad primero:</strong> CardMax no requiere cuenta, no solicita credenciales bancarias y procesa tus notificaciones de compra <strong>exclusivamente en tu dispositivo</strong>. Nunca subimos tus transacciones, textos de notificación ni mensajes personales a nuestros servidores.
+        <strong>Resumen:</strong> Tus tarjetas, gastos y el análisis de notificaciones bancarias se procesan y almacenan <strong>únicamente de forma local en tu dispositivo</strong>. Nunca subimos tus gastos ni tus notificaciones a nuestros servidores ni vendemos tus datos. Opcionalmente puedes iniciar sesión con Google para guardar una copia cifrada en la carpeta privada de datos de la app en tu propio Google Drive. La versión gratuita muestra anuncios mediante Google AdMob, que puede recopilar identificadores del dispositivo para mostrar publicidad.
       </div>
 
-      <h2>1. Información a la que accedemos y cómo se procesa</h2>
+      <h2>1. Almacenamiento Local y Acceso a Notificaciones</h2>
+      <p>La App te ayuda a controlar tus gastos, ciclos de facturación y límites de recompensas. Todos los registros que creas (nombres de tarjetas, últimos 4 dígitos opcionales, montos, comercios, fechas de corte y reglas) se almacenan <strong>exclusivamente en el almacenamiento local de tu dispositivo</strong>.</p>
       <ul>
-        <li><strong>Acceso a notificaciones (<code>NotificationListenerService</code>):</strong> Con tu permiso explícito, CardMax lee notificaciones únicamente de apps bancarias compatibles, billeteras digitales (Google Wallet, Samsung Pay), alertas bancarias de LINE o apps que tú mismo enseñes a reconocer. Solo extrae el monto, comercio, fecha y los últimos 4 dígitos opcionales de la tarjeta para registrar el gasto localmente.</li>
-        <li><strong>Filtrado de contenido sensible:</strong> Los códigos de verificación (OTP), contraseñas dinámicas, publicidad y mensajes que no sean compras se ignoran automáticamente y nunca se almacenan.</li>
-        <li><strong>Sin carga a servidores:</strong> Las transacciones y notificaciones permanecen guardadas localmente en la base de datos privada de tu dispositivo (Room/SQLite).</li>
+        <li><strong>Permiso de acceso a notificaciones:</strong> Si activas el acceso a notificaciones de Android, la App analiza las alertas de bancos, LINE o billeteras digitales <strong>exclusivamente en tu dispositivo</strong> para registrar gastos automáticamente. El contenido de las notificaciones <strong>nunca</strong> se envía a servidores del desarrollador ni a terceros.</li>
+        <li><strong>Sin credenciales sensibles:</strong> La App <strong>no</strong> solicita, recopila ni almacena números completos de tarjeta, códigos CVV, fechas de vencimiento ni contraseñas bancarias.</li>
+        <li><strong>Exportación CSV:</strong> Si exportas movimientos a CSV, el archivo se guarda únicamente en la ubicación que tú elijas en tu dispositivo.</li>
       </ul>
 
-      <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+      <h2>2. Inicio de Sesión con Google y Copia Cifrada en Google Drive (Opcional)</h2>
+      <p>La App ofrece una función opcional de copia de seguridad y restauración en la nube, activa únicamente cuando inicias sesión con tu cuenta de Google:</p>
       <ul>
-        <li>Perfiles de tarjetas añadidos (banco, nombre, últimos 4 dígitos opcionales, fecha de corte, tasa de recompensa y límite mensual).</li>
-        <li>Registros de transacciones (manuales o detectados) y alertas pendientes de asignación.</li>
-        <li>Reglas aprendidas de clasificación automática creadas por ti.</li>
+        <li><strong>Alcance utilizado:</strong> Solo solicitamos el correo electrónico de tu cuenta de Google y el permiso <code>https://www.googleapis.com/auth/drive.appdata</code>. La App solo puede acceder a su propia carpeta oculta en tu Google Drive personal y no puede ver, modificar ni eliminar otros archivos de tu Drive.</li>
+        <li><strong>Cifrado en el dispositivo:</strong> Antes de subirse, la copia de seguridad se cifra localmente con <strong>AES-256-GCM</strong>. El desarrollador no puede acceder ni descifrar tu copia de seguridad.</li>
+        <li><strong>Cumplimiento de Uso Limitado de API de Google:</strong> El uso y la transferencia de información recibida de las API de Google cumplen con la <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Política de Datos de Usuario de los Servicios API de Google</a>, incluidos los requisitos de Uso Limitado.</li>
       </ul>
 
-      <h2>3. Copia de seguridad opcional (Google Drive)</h2>
-      <p>Si activas la copia de seguridad opcional, el archivo se guarda únicamente en tu cuenta personal de Google Drive mediante las API oficiales de Google. El desarrollador no puede ver ni acceder a esos datos.</p>
-
-      <h2>4. Comentarios y reportes opcionales</h2>
-      <p>Cuando envías voluntariamente un reporte de error o sugerencia desde la app, solo se envía la categoría, el mensaje, la versión de la app, el modelo del dispositivo, la versión de Android y tu correo opcional de respuesta a través de Google Apps Script, únicamente para resolver el problema y responderte.</p>
-
-      <h2>5. Servicios de terceros y uso compartido de datos</h2>
-      <p>No vendemos tus datos personales. CardMax utiliza los siguientes servicios de terceros:</p>
+      <h2>3. Servicios de Publicidad de Terceros (Google AdMob)</h2>
+      <p>Para mantener la versión gratuita, la App (cuando no tienes suscripción Pro sin anuncios) integra <strong>Google AdMob</strong> para mostrar banners y anuncios intersticiales. Google AdMob y sus socios certificados pueden recopilar y compartir automáticamente mediante su SDK:</p>
       <ul>
-        <li><strong>Google AdMob (Publicidad):</strong> En la versión gratuita, AdMob puede recopilar el identificador de publicidad, ubicación aproximada (según IP) y diagnósticos de anuncios. Los suscriptores de CardMax Pro no ven anuncios. Consulta la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de Google</a>.</li>
-        <li><strong>Google Play Billing (Compras integradas):</strong> Procesa las suscripciones Pro (<code>cardmax_pro</code>) y aportes opcionales. CardMax nunca recibe ni guarda datos de tu tarjeta de pago.</li>
-        <li><strong>Imágenes de tarjetas:</strong> Se descargan imágenes públicas mediante HTTPS y se almacenan en caché localmente sin enviar datos personales.</li>
+        <li><strong>ID del dispositivo u otros identificadores:</strong> Como el ID de publicidad de Android (AAID / <code>AD_ID</code>).</li>
+        <li><strong>Ubicación aproximada:</strong> Región estimada a partir de tu dirección IP para la entrega de anuncios y cumplimiento normativo.</li>
+        <li><strong>Interacciones y diagnósticos:</strong> Impresiones, clics, registros de fallos y métricas de rendimiento para medición de anuncios y prevención de fraude.</li>
+      </ul>
+      <ul>
+        <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de sitios web o aplicaciones que usan nuestros servicios</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a></li>
       </ul>
 
-      <h2>6. Retención, eliminación y seguridad</h2>
-      <p>Puedes eliminar transacciones, tarjetas o reglas aprendidas en cualquier momento dentro de la app, revocar el acceso a notificaciones en los ajustes de Android, o borrar los datos / desinstalar CardMax para eliminar toda la información local de forma permanente. Toda comunicación de red utiliza cifrado HTTPS/TLS. CardMax no está dirigida a menores de 13 años.</p>
+      <h2>4. Compras en la App y Suscripciones (Google Play Billing)</h2>
+      <p>Las suscripciones opcionales Pro sin anuncios y las propinas voluntarias se procesan de forma segura mediante <strong>Google Play Billing</strong>. La App no recibe ni almacena números de tarjetas de pago ni información financiera.</p>
 
-      <h2>7. Cambios y contacto</h2>
-      <p>Podemos actualizar esta política cuando sea necesario publicando la versión revisada en esta misma página. Si tienes dudas, contáctanos mediante el formulario dentro de la app: <strong>Más y herramientas → Reportar error / Sugerencia</strong> (puedes incluir tu correo opcionalmente para recibir respuesta).</p>
-    </article>
+      <h2>5. Reportes de Errores y Comentarios (Opcional)</h2>
+      <p>Solo si envías manualmente un reporte o comentario desde la App, se transmitirá el mensaje que escribas, tu correo de respuesta opcional y la versión básica de la app y modelo del dispositivo únicamente para soporte y resolución de errores.</p>
+
+      <h2>6. Compartición de Datos</h2>
+      <p>No vendemos ni alquilamos tus datos personales ni de gastos. Aparte de los servicios de Google mencionados (AdMob, copia opcional en Google Drive y Google Play Billing) y los comentarios que envíes explícitamente, no compartimos tus datos con terceros.</p>
+
+      <h2>7. Tus Opciones y Eliminación de Datos</h2>
+      <ul>
+        <li><strong>Eliminar datos locales:</strong> Puedes borrar registros individuales o todos en la App en cualquier momento, o eliminarlos permanentemente borrando el almacenamiento de la App en Ajustes o desinstalándola.</li>
+        <li><strong>Eliminar copias en la nube y revocar acceso:</strong> Puedes cerrar sesión de Google en la App, revocar permisos en <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Permisos de tu cuenta de Google</a> y eliminar los datos ocultos desde Google Drive en <em>Configuración → Administrar aplicaciones</em>.</li>
+        <li><strong>Desactivar acceso a notificaciones:</strong> Puedes revocarlo en cualquier momento desde Android en <em>Ajustes → Notificaciones → Notificaciones de dispositivos y apps</em>.</li>
+        <li><strong>Gestionar anuncios personalizados:</strong> En Android, ve a <em>Ajustes → Google → Anuncios</em> para restablecer o eliminar tu ID de publicidad.</li>
+      </ul>
+
+      <h2>8. Privacidad de Menores</h2>
+      <p>La App está destinada a un público adulto general y no está dirigida a menores de 13 años (o la edad mínima legal aplicable en tu país). No recopilamos intencionadamente datos personales de menores.</p>
+
+      <h2>9. Cambios en esta Política</h2>
+      <p>Podemos actualizar esta Política de Privacidad para reflejar cambios legales o nuevas funciones. Cualquier cambio se publicará en esta página con la nueva fecha de actualización.</p>
+
+      <h2>10. Contacto</h2>
+      <p>Si tienes preguntas sobre esta Política de Privacidad, contáctanos:</p>
+      <ul>
+        <li>Desarrollador: <strong>Akun</strong></li>
+        <li>Correo electrónico: <a href="mailto:akunsupport52@gmail.com">akunsupport52@gmail.com</a></li>
+      </ul>
+    </section>
 
     <footer>
-      &copy; 2026 CardMax (<code>com.akun.cardmax</code>). All rights reserved.
+      &copy; 2026 Akun. All rights reserved.
     </footer>
-  </div>
-
-  <script>
-    const SUPPORTED = ["en", "zh-TW", "ja", "ko", "es"];
-
-    function normalizeLang(raw) {
-      if (!raw) return null;
-      const lower = raw.toLowerCase();
-      if (lower.startsWith("zh")) return "zh-TW";
-      if (lower.startsWith("ja")) return "ja";
-      if (lower.startsWith("ko")) return "ko";
-      if (lower.startsWith("es")) return "es";
-      if (lower.startsWith("en")) return "en";
-      return null;
-    }
-
-    function setLang(lang) {
-      const target = SUPPORTED.includes(lang) ? lang : "en";
-      document.documentElement.lang = target;
-      document.querySelectorAll("article").forEach(el => {
-        el.classList.toggle("active", el.id === "lang-" + target);
-      });
-      document.querySelectorAll(".lang-btn").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.lang === target);
-      });
-      try {
-        history.replaceState(null, "", "#" + target);
-      } catch (e) {}
-    }
-
-    (function init() {
-      const params = new URLSearchParams(window.location.search);
-      const fromQuery = normalizeLang(params.get("lang"));
-      const fromHash = normalizeLang(window.location.hash.replace("#", ""));
-      const fromNav = normalizeLang(navigator.language || navigator.userLanguage);
-      setLang(fromQuery || fromHash || fromNav || "en");
-    })();
-  </script>
+  </main>
 </body>
 </html>
